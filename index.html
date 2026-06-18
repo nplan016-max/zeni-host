@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zeni Host — VDS-серверы</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="nav">
+      <a class="logo" href="#">Zeni<span>Host</span></a>
+      <button class="menu-btn" id="menuBtn">☰</button>
+      <div class="menu" id="menu">
+        <a href="#plans">Тарифы</a>
+        <a href="#features">Преимущества</a>
+        <a href="#socials">Соцсети</a><a href="#faq">FAQ</a>
+        <a class="nav-cta" href="#plans">Заказать</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <p class="badge">SSD • DDoS защита • Поддержка 24/7</p>
+        <h1>Мощные VDS‑серверы для любых задач</h1>
+        <p class="hero-text">Размещайте проекты на производительных VDS‑серверах с полным root‑доступом, высокой стабильностью и быстрым развертыванием.</p>
+        
+<div style="margin:15px 0">
+<label>Валюта: </label>
+<select id="currencySelect">
+<option value="RUB">Рубли (₽)</option>
+<option value="KZT">Тенге (₸)</option>
+<option value="UAH">Гривны (₴)</option>
+</select>
+</div>
+
+<div class="hero-actions">
+          <a class="btn primary" href="#plans">Выбрать тариф</a>
+          <a class="btn secondary" href="#features">Подробнее</a>
+        </div>
+        <div class="stats">
+          <div><strong>99.9%</strong><span>аптайм</span></div>
+          <div><strong>24/7</strong><span>поддержка</span></div>
+          <div><strong>1 мин</strong><span>старт</span></div>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="server-top"><span></span><span></span><span></span></div>
+        <h3>Сервер Zeni Cloud</h3>
+        <div class="bar"><span style="width: 88%"></span></div>
+        <p>CPU Load: 12%</p>
+        <div class="bar"><span style="width: 62%"></span></div>
+        <p>RAM Usage: 38%</p>
+        <div class="mini-grid">
+          <div>SSL<br><b>ON</b></div>
+          <div>DDoS<br><b>ON</b></div>
+          <div>Backup<br><b>Daily</b></div>
+          <div>Panel<br><b>Ready</b></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" id="features">
+      <h2>Почему выбирают наши VDS</h2>
+      <div class="feature-grid">
+        <article><h3>Быстрые SSD-диски</h3><p>Ваш сайт загружается быстрее благодаря современному серверному оборудованию.</p></article>
+        <article><h3>Бесплатный SSL</h3><p>Защитите сайт и повысьте доверие клиентов без дополнительной оплаты.</p></article>
+        <article><h3>Ежедневные бэкапы</h3><p>Мы сохраняем резервные копии, чтобы вы могли восстановить проект.</p></article>
+        <article><h3>Удобная панель</h3><p>Управляйте доменами, базами данных, почтой и файлами в пару кликов.</p></article>
+      </div>
+    </section>
+
+    <section class="plans" id="plans">
+      <h2>Тарифы VDS</h2>
+      <div class="plan-grid">
+        <article class="plan">
+          <h3>START</h3>
+          <p class="price"><span class="price-value" data-rub="980">980 ₽</span><span>/мес</span></p>
+          <ul><li>1 vCPU</li><li>2 GB RAM</li><li>25 GB NVMe SSD</li><li>Root-доступ</li></ul>
+          <a class="btn primary" href="mailto:sales@zenihost.local?subject=Заказ тарифа START">Заказать</a>
+        </article>
+        <article class="plan popular">
+          <p class="label">Популярный</p>
+          <h3>Business</h3>
+          <p class="price"><span class="price-value" data-rub="1990">1990 ₽</span><span>/мес</span></p>
+          <ul><li>2 vCPU</li><li>4 GB RAM</li><li>60 GB NVMe SSD</li><li>DDoS защита</li></ul>
+          <a class="btn primary" href="mailto:sales@zenihost.local?subject=Заказ тарифа Business">Заказать</a>
+        </article>
+        <article class="plan">
+          <h3>Pro</h3>
+          <p class="price">4<span class="price-value" data-rub="980">980 ₽</span><span>/мес</span></p>
+          <ul><li>4 vCPU</li><li>8 GB RAM</li><li>120 GB NVMe SSD</li><li>Приоритетная поддержка</li></ul>
+          <a class="btn primary" href="mailto:sales@zenihost.local?subject=Заказ тарифа Pro">Заказать</a>
+        </article>
+      </div>
+    </section>
+
+
+<section class="plans" id="rust-devblog">
+<h2>RUST DEVBLOG</h2>
+<div class="plan-grid">
+
+<article class="plan">
+<h3>Devblog 236</h3>
+<p class="price">900 ₽<span>/месяц</span></p>
+<ul>
+<li>400% CPU</li>
+<li>10240MB RAM</li>
+<li>30720MB SSD</li>
+<li>250 слотов</li>
+<li>500Mbps</li>
+<li>99% Uptime</li>
+<li>Панель управления</li>
+<li>DDoS защита</li>
+<li>24/7 поддержка</li>
+<li>3 Бэкапа</li>
+<li>1 База Данных</li>
+</ul>
+<a class="btn primary" href="#">Заказать</a>
+</article>
+
+<article class="plan popular">
+<p class="label">Популярный</p>
+<h3>Devblog 266</h3>
+<p class="price">1100 ₽<span>/месяц</span></p>
+<ul>
+<li>600% CPU</li>
+<li>10240MB RAM</li>
+<li>30720MB SSD</li>
+<li>250 слотов</li>
+<li>1000Mbps</li>
+<li>99% Uptime</li>
+<li>Панель управления</li>
+<li>DDoS защита</li>
+<li>24/7 поддержка</li>
+<li>Выделенный IP</li>
+<li>3 Бэкапа</li>
+<li>1 База Данных</li>
+</ul>
+<a class="btn primary" href="#">Заказать</a>
+</article>
+
+<article class="plan">
+<h3>Devblog 280</h3>
+<p class="price">1100 ₽<span>/месяц</span></p>
+<ul>
+<li>600% CPU</li>
+<li>12288MB RAM</li>
+<li>30720MB SSD</li>
+<li>250 слотов</li>
+<li>1000Mbps</li>
+<li>99% Uptime</li>
+<li>Панель управления</li>
+<li>DDoS защита</li>
+<li>24/7 поддержка</li>
+<li>Выделенный IP</li>
+<li>3 Бэкапа</li>
+<li>1 База Данных</li>
+</ul>
+<a class="btn primary" href="#">Заказать</a>
+</article>
+
+</div>
+</section>
+
+
+    <section class="cta">
+      <h2>Готовы заказать VDS?</h2>
+      <p>Выберите сервер и начните работу уже сегодня.</p>
+      <a class="btn primary" href="#plans">Смотреть тарифы</a>
+    </section>
+
+    
+<section class="socials" id="socials">
+  <h2>Соцсети</h2>
+  <div class="plan-grid">
+    <article class="plan">
+      <h3>Discord</h3>
+      <p>Присоединяйтесь к нашему Discord-сообществу.</p>
+      <a class="btn primary" href="https://discord.gg/CY3a67DDKy" target="_blank">Перейти в Discord</a>
+    </article>
+
+    <article class="plan">
+      <h3>Telegram</h3>
+      <p>Следите за новостями и обновлениями в Telegram.</p>
+      <a class="btn primary" href="https://t.me/zenihost" target="_blank">Перейти в Telegram</a>
+    </article>
+
+<article class="plan">
+  <h3>VK</h3>
+  <p>Сообщество ВКонтакте.</p>
+  <a class="btn primary" href="#" onclick="showVkDev(event)">Перейти в VK</a>
+</article>
+
+  </div>
+</section>
+
+
+<section class="faq" id="faq">
+      <h2>FAQ</h2>
+      <details><summary>Можно ли подключить свой домен?</summary><p>Да, вы можете подключить любой домен через DNS-настройки.</p></details>
+      <details><summary>Есть ли SSL-сертификат?</summary><p>Да, SSL включён во все тарифы бесплатно.</p></details>
+      <details><summary>Как запустить локально?</summary><p>Откройте файл index.html в браузере или запустите локальный сервер.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2026 Zeni Host. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+
+<script>
+const rates = {
+  RUB: 1,
+  KZT: 5.8,
+  UAH: 0.45
+};
+const symbols = {
+  RUB: '₽',
+  KZT: '₸',
+  UAH: '₴'
+};
+
+function formatPrice(value) {
+  return new Intl.NumberFormat('ru-RU').format(Math.round(value));
+}
+
+document.addEventListener('DOMContentLoaded', () => {
+  const sel = document.getElementById('currencySelect');
+  if (!sel) return;
+
+  function updatePrices() {
+    const cur = sel.value;
+    document.querySelectorAll('.price-value').forEach(el => {
+      const rub = Number(el.dataset.rub);
+      el.textContent = formatPrice(rub * rates[cur]) + ' ' + symbols[cur];
+    });
+  }
+
+  sel.addEventListener('change', updatePrices);
+  updatePrices();
+});
+</script>
+
+<script>
+function showVkDev(e){
+ e.preventDefault();
+ const box=document.createElement('div');
+ box.style.position='fixed';
+ box.style.top='20px';
+ box.style.right='20px';
+ box.style.background='#222';
+ box.style.color='#fff';
+ box.style.padding='12px 18px';
+ box.style.border='1px solid #00cfff';
+ box.style.borderRadius='10px';
+ box.style.zIndex='9999';
+ box.innerText='⚠ VK находится в разработке!';
+ document.body.appendChild(box);
+ setTimeout(()=>box.remove(),3000);
+}
+</script>
+</body>
+
+</html>
